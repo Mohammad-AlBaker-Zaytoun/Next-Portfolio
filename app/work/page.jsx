@@ -40,6 +40,22 @@ const projects = [
   {
     num: "02",
     category: "Fullstack",
+    title: "Soulution",
+    description:
+      "Bilingual Arabic and English website for a psychological clinic in Lebanon. Mobile first, with right-to-left support, smooth animations and one-tap WhatsApp booking.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+    ],
+    image: "/assets/work/soulution.jpg",
+    live: "https://www.soulutionclinic.com",
+    github: "",
+  },
+  {
+    num: "03",
+    category: "Fullstack",
     title: "Zaytoun Solutions",
     description:
       "Business platform for Zaytoun Solutions: company website, e-commerce store, academy and admin back office, plus the networking, Linux engineering and machine learning behind it.",
@@ -57,7 +73,7 @@ const projects = [
     github: "",
   },
   {
-    num: "03",
+    num: "04",
     category: "Backend",
     title: "SMS & WhatsApp OTP Service",
     description:
@@ -68,7 +84,7 @@ const projects = [
     github: "",
   },
   {
-    num: "04",
+    num: "05",
     category: "Fullstack",
     title: "Ticketing System",
     description:
@@ -84,7 +100,7 @@ const projects = [
     github: "",
   },
   {
-    num: "05",
+    num: "06",
     category: "Fullstack",
     title: "Voucher Platform",
     description:
@@ -95,7 +111,7 @@ const projects = [
     github: "",
   },
   {
-    num: "06",
+    num: "07",
     category: "Fullstack",
     title: "HR System",
     description:
@@ -112,7 +128,7 @@ const projects = [
     github: "",
   },
   {
-    num: "07",
+    num: "08",
     category: "Fullstack",
     title: "FlashCalls Prevention",
     description:
@@ -128,7 +144,7 @@ const projects = [
     github: "",
   },
   {
-    num: "08",
+    num: "09",
     category: "Fullstack",
     title: "Soléna",
     description:
@@ -139,7 +155,7 @@ const projects = [
     github: "",
   },
   {
-    num: "09",
+    num: "10",
     category: "Fullstack",
     title: "Pro Tuning",
     description:
@@ -154,7 +170,7 @@ const projects = [
     github: "",
   },
   {
-    num: "10",
+    num: "11",
     category: "Mobile",
     title: "Zaytoun Store App",
     description:
@@ -165,7 +181,7 @@ const projects = [
     github: "",
   },
   {
-    num: "11",
+    num: "12",
     category: "Open source",
     title: "whish-pay",
     description:
@@ -176,7 +192,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/whish-pay",
   },
   {
-    num: "12",
+    num: "13",
     category: "Open source",
     title: "icarry-sdk",
     description:
@@ -187,7 +203,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/icarry-sdk",
   },
   {
-    num: "13",
+    num: "14",
     category: "Open source",
     title: "olx-lebanon-sdk",
     description:
@@ -198,7 +214,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/olx-lebanon-sdk",
   },
   {
-    num: "14",
+    num: "15",
     category: "Backend",
     title: "Flyesim",
     description: "Esim services provider.",
@@ -213,7 +229,7 @@ const projects = [
     github: "",
   },
   {
-    num: "15",
+    num: "16",
     category: "Fullstack",
     title: "QR Menu",
     description: "QR Menu SAAS system for rest-caffe with admin area",
@@ -228,7 +244,7 @@ const projects = [
     github: "",
   },
   {
-    num: "16",
+    num: "17",
     category: "Fullstack",
     title: "Pancake Paradise",
     description: "Beautiful landing page for a pancake shop startup.",
@@ -243,7 +259,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/pancake-world",
   },
   {
-    num: "17",
+    num: "18",
     category: "Fullstack",
     title: "VivaPain",
     description:
@@ -254,7 +270,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/VIVAPAINNoPainNoGain",
   },
   {
-    num: "18",
+    num: "19",
     category: "Fullstack",
     title: "Todos",
     description:
@@ -270,7 +286,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Todo-next-WebApp",
   },
   {
-    num: "19",
+    num: "20",
     category: "frontend",
     title: "YouTube Playlist Calculator",
     description: "Calculate your playlists time easily.",
@@ -281,7 +297,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/YouTube-Playlist-Calculator",
   },
   {
-    num: "20",
+    num: "21",
     category: "frontend",
     title: "Arabic Arabic Converter for Adobe",
     description:
@@ -293,7 +309,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/arabic-arabic-converter",
   },
   {
-    num: "21",
+    num: "22",
     category: "frontend",
     title: "Finite State Machine Designer",
     description: "Design your finite state machines here.",
@@ -304,7 +320,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/Finite-State-Machine-Designer",
   },
   {
-    num: "22",
+    num: "23",
     category: "Backend",
     title: "Muslim Prayers API",
     description:
@@ -315,7 +331,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Prayers-API",
   },
   {
-    num: "23",
+    num: "24",
     category: "Fullstack",
     title: "Zaytoun CRS",
     description: "Frontpage for the computer repair service zaytoun crs",
