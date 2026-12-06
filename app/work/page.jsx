@@ -74,6 +74,125 @@ const projects = [
   },
   {
     num: "04",
+    category: "Fullstack",
+    title: "ELVORIA Perfumes",
+    description:
+      "White-label website template for perfume houses in Lebanon, first launched for ELVORIA French Perfumes. Bilingual Arabic (default, right to left) and English, mobile first, with a full catalogue, one-tap WhatsApp ordering and smooth motion. A new client is a config change: name, logo, colours, products and contacts.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/elvoria-perfumes.jpg",
+    live: "https://elvoria-flax.vercel.app",
+    github: "",
+  },
+  {
+    num: "05",
+    category: "Fullstack",
+    title: "IRONCEDAR Moto Garage",
+    description:
+      "White-label website template for motorcycle repair workshops. Bilingual Arabic and English with right-to-left layout, a WhatsApp booking form, live open-now status, an animated rev-counter ignition and a custom spark-plug cursor. Each client is a config change on one shared codebase.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/ironcedar-moto-garage.jpg",
+    live: "https://ironcedar.vercel.app",
+    github: "",
+  },
+  {
+    num: "06",
+    category: "Fullstack",
+    title: "ROADLINE Motorcycles",
+    description:
+      "White-label website template for motorcycle dealers and resellers. Bilingual Arabic and English, a filterable bike inventory with shareable bike links, photo galleries, WhatsApp enquiries and a bike that rolls in on page load. One codebase, one deployment per dealer.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/roadline-motorcycles.jpg",
+    live: "https://roadline-nine.vercel.app",
+    github: "",
+  },
+  {
+    num: "07",
+    category: "Fullstack",
+    title: "GEARHOUSE Auto Care",
+    description:
+      "White-label website template for independent car repair garages. Bilingual Arabic and English, a symptom guide, service price list, WhatsApp booking with validation and a dashboard-gauge ignition self-test. Built mobile first and fully static on Vercel.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/gearhouse-auto-care.jpg",
+    live: "https://gearhouse-liart.vercel.app",
+    github: "",
+  },
+  {
+    num: "08",
+    category: "Fullstack",
+    title: "MERIDIAN Auto Gallery",
+    description:
+      "White-label website template for car dealers in Lebanon. Bilingual Arabic and English, a filterable showroom with deep links, side-by-side car comparison, quick search, inspection reports and WhatsApp enquiries per car, with a custom car-key cursor.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/meridian-auto-gallery.jpg",
+    live: "https://meridian-ashy-six.vercel.app",
+    github: "",
+  },
+  {
+    num: "09",
+    category: "Fullstack",
+    title: "OLD TOWN Barber Co.",
+    description:
+      "White-label website template for barber shops. Bilingual Arabic and English, a booking builder that picks services, barber, day and time and sends it on WhatsApp, a price board, lookbook and an animated barber pole. Each shop is a config change.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/oldtown-barber.jpg",
+    live: "https://oldtown-omega.vercel.app",
+    github: "",
+  },
+  {
+    num: "10",
+    category: "Fullstack",
+    title: "PAGES & PENS Library",
+    description:
+      "White-label website template for Lebanese libraries that sell books and school supplies. Bilingual Arabic and English with books in Arabic, English and French, Arabic-aware search, a school-list builder sent on WhatsApp, and a bookshelf hero.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/pages-and-pens-library.jpg",
+    live: "https://pagesandpens.vercel.app",
+    github: "",
+  },
+  {
+    num: "11",
     category: "Backend",
     title: "SMS & WhatsApp OTP Service",
     description:
@@ -84,7 +203,7 @@ const projects = [
     github: "",
   },
   {
-    num: "05",
+    num: "12",
     category: "Fullstack",
     title: "Ticketing System",
     description:
@@ -100,7 +219,7 @@ const projects = [
     github: "",
   },
   {
-    num: "06",
+    num: "13",
     category: "Fullstack",
     title: "Voucher Platform",
     description:
@@ -111,7 +230,7 @@ const projects = [
     github: "",
   },
   {
-    num: "07",
+    num: "14",
     category: "Fullstack",
     title: "HR System",
     description:
@@ -128,7 +247,7 @@ const projects = [
     github: "",
   },
   {
-    num: "08",
+    num: "15",
     category: "Fullstack",
     title: "FlashCalls Prevention",
     description:
@@ -144,7 +263,7 @@ const projects = [
     github: "",
   },
   {
-    num: "09",
+    num: "16",
     category: "Fullstack",
     title: "Soléna",
     description:
@@ -155,7 +274,7 @@ const projects = [
     github: "",
   },
   {
-    num: "10",
+    num: "17",
     category: "Fullstack",
     title: "Pro Tuning",
     description:
@@ -170,7 +289,7 @@ const projects = [
     github: "",
   },
   {
-    num: "11",
+    num: "18",
     category: "Mobile",
     title: "Zaytoun Store App",
     description:
@@ -181,7 +300,7 @@ const projects = [
     github: "",
   },
   {
-    num: "12",
+    num: "19",
     category: "Open source",
     title: "whish-pay",
     description:
@@ -192,7 +311,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/whish-pay",
   },
   {
-    num: "13",
+    num: "20",
     category: "Open source",
     title: "icarry-sdk",
     description:
@@ -203,7 +322,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/icarry-sdk",
   },
   {
-    num: "14",
+    num: "21",
     category: "Open source",
     title: "olx-lebanon-sdk",
     description:
@@ -214,7 +333,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/olx-lebanon-sdk",
   },
   {
-    num: "15",
+    num: "22",
     category: "Backend",
     title: "Flyesim",
     description: "Esim services provider.",
@@ -229,7 +348,7 @@ const projects = [
     github: "",
   },
   {
-    num: "16",
+    num: "23",
     category: "Fullstack",
     title: "QR Menu",
     description: "QR Menu SAAS system for rest-caffe with admin area",
@@ -244,7 +363,7 @@ const projects = [
     github: "",
   },
   {
-    num: "17",
+    num: "24",
     category: "Fullstack",
     title: "Pancake Paradise",
     description: "Beautiful landing page for a pancake shop startup.",
@@ -259,7 +378,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/pancake-world",
   },
   {
-    num: "18",
+    num: "25",
     category: "Fullstack",
     title: "VivaPain",
     description:
@@ -270,7 +389,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/VIVAPAINNoPainNoGain",
   },
   {
-    num: "19",
+    num: "26",
     category: "Fullstack",
     title: "Todos",
     description:
@@ -286,7 +405,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Todo-next-WebApp",
   },
   {
-    num: "20",
+    num: "27",
     category: "frontend",
     title: "YouTube Playlist Calculator",
     description: "Calculate your playlists time easily.",
@@ -297,7 +416,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/YouTube-Playlist-Calculator",
   },
   {
-    num: "21",
+    num: "28",
     category: "frontend",
     title: "Arabic Arabic Converter for Adobe",
     description:
@@ -309,7 +428,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/arabic-arabic-converter",
   },
   {
-    num: "22",
+    num: "29",
     category: "frontend",
     title: "Finite State Machine Designer",
     description: "Design your finite state machines here.",
@@ -320,7 +439,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/Finite-State-Machine-Designer",
   },
   {
-    num: "23",
+    num: "30",
     category: "Backend",
     title: "Muslim Prayers API",
     description:
@@ -331,7 +450,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Prayers-API",
   },
   {
-    num: "24",
+    num: "31",
     category: "Fullstack",
     title: "Zaytoun CRS",
     description: "Frontpage for the computer repair service zaytoun crs",
