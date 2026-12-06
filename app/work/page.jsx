@@ -77,7 +77,7 @@ const projects = [
     category: "Fullstack",
     title: "ELVORIA Perfumes",
     description:
-      "White-label website template for perfume houses in Lebanon, first launched for ELVORIA French Perfumes. Bilingual Arabic (default, right to left) and English, mobile first, with a full catalogue, one-tap WhatsApp ordering and smooth motion. A new client is a config change: name, logo, colours, products and contacts.",
+      "White-label website template for perfume houses in Lebanon, first launched for ELVORIA French Perfumes. Bilingual Arabic (right to left) and English, mobile first, with a full catalogue, one-tap WhatsApp ordering and smooth motion. A new client is a config change: name, logo, colours, products and contacts.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
@@ -94,7 +94,7 @@ const projects = [
     category: "Fullstack",
     title: "IRONCEDAR Moto Garage",
     description:
-      "White-label website template for motorcycle repair workshops. Bilingual Arabic and English with right-to-left layout, a WhatsApp booking form, live open-now status, an animated rev-counter ignition and a custom spark-plug cursor. Each client is a config change on one shared codebase.",
+      "White-label website template for motorcycle repair workshops. Bilingual Arabic (right to left) and English, a WhatsApp booking form, live open-now status, an animated rev-counter ignition and a custom spark-plug cursor. Each client is a config change on one shared codebase.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
@@ -111,7 +111,7 @@ const projects = [
     category: "Fullstack",
     title: "ROADLINE Motorcycles",
     description:
-      "White-label website template for motorcycle dealers and resellers. Bilingual Arabic and English, a filterable bike inventory with shareable bike links, photo galleries, WhatsApp enquiries and a bike that rolls in on page load. One codebase, one deployment per dealer.",
+      "White-label website template for motorcycle dealers and resellers. Bilingual Arabic (right to left) and English, a filterable bike inventory with shareable bike links, photo galleries, WhatsApp enquiries and a bike that rolls in on page load. One codebase, one deployment per dealer.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
@@ -128,7 +128,7 @@ const projects = [
     category: "Fullstack",
     title: "GEARHOUSE Auto Care",
     description:
-      "White-label website template for independent car repair garages. Bilingual Arabic and English, a symptom guide, service price list, WhatsApp booking with validation and a dashboard-gauge ignition self-test. Built mobile first and fully static on Vercel.",
+      "White-label website template for independent car repair garages. Bilingual Arabic (right to left) and English, a symptom guide, service prices, fixed-price packages, WhatsApp booking with validation and a warning-light ignition self-test. Built mobile first and fully static on Vercel.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
@@ -145,7 +145,7 @@ const projects = [
     category: "Fullstack",
     title: "MERIDIAN Auto Gallery",
     description:
-      "White-label website template for car dealers in Lebanon. Bilingual Arabic and English, a filterable showroom with deep links, side-by-side car comparison, quick search, inspection reports and WhatsApp enquiries per car, with a custom car-key cursor.",
+      "White-label website template for car dealers in Lebanon. Bilingual Arabic (right to left) and English, a filterable showroom with deep links, side-by-side car comparison, quick search and WhatsApp enquiries per car, with a custom car-key cursor.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
@@ -162,7 +162,7 @@ const projects = [
     category: "Fullstack",
     title: "OLD TOWN Barber Co.",
     description:
-      "White-label website template for barber shops. Bilingual Arabic and English, a booking builder that picks services, barber, day and time and sends it on WhatsApp, a price board, lookbook and an animated barber pole. Each shop is a config change.",
+      "White-label website template for barber shops. Bilingual Arabic (right to left) and English, a booking builder that picks services, barber, day and time and sends it on WhatsApp, a price board, lookbook and an animated barber pole. Each shop is a config change.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
@@ -179,7 +179,7 @@ const projects = [
     category: "Fullstack",
     title: "PAGES & PENS Library",
     description:
-      "White-label website template for Lebanese libraries that sell books and school supplies. Bilingual Arabic and English with books in Arabic, English and French, Arabic-aware search, a school-list builder sent on WhatsApp, and a bookshelf hero.",
+      "White-label website template for Lebanese libraries that sell books and school supplies. Bilingual Arabic (right to left) and English with books in Arabic, English and French, Arabic-aware search, school-list requests sent on WhatsApp, and a bookshelf hero.",
     stack: [
       { name: "Next.Js" },
       { name: "TypeScript" },
