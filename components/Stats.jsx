@@ -11,7 +11,7 @@ const stats = [
     showPlus: true,
   },
   {
-    num: 51,
+    num: 52,
     text: "Projects Completed",
     showPlus: true,
   },
