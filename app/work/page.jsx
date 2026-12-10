@@ -105,7 +105,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/elvoria-perfumes.jpg",
-    live: "https://elvoria-flax.vercel.app",
+    live: "https://elvoria.zaytounsolutions.com",
     github: "",
   },
   {
@@ -122,7 +122,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/ironcedar-moto-garage.jpg",
-    live: "https://ironcedar.vercel.app",
+    live: "https://ironcedar.zaytounsolutions.com",
     github: "",
   },
   {
@@ -139,7 +139,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/roadline-motorcycles.jpg",
-    live: "https://roadline-nine.vercel.app",
+    live: "https://roadline.zaytounsolutions.com",
     github: "",
   },
   {
@@ -156,7 +156,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/gearhouse-auto-care.jpg",
-    live: "https://gearhouse-liart.vercel.app",
+    live: "https://gearhouse.zaytounsolutions.com",
     github: "",
   },
   {
@@ -173,7 +173,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/meridian-auto-gallery.jpg",
-    live: "https://meridian-ashy-six.vercel.app",
+    live: "https://meridian.zaytounsolutions.com",
     github: "",
   },
   {
@@ -190,7 +190,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/oldtown-barber.jpg",
-    live: "https://oldtown-omega.vercel.app",
+    live: "https://oldtown.zaytounsolutions.com",
     github: "",
   },
   {
@@ -207,7 +207,7 @@ const projects = [
       { name: "Vercel" },
     ],
     image: "/assets/work/pages-and-pens-library.jpg",
-    live: "https://pagesandpens.vercel.app",
+    live: "https://pagesandpens.zaytounsolutions.com",
     github: "",
   },
   {
