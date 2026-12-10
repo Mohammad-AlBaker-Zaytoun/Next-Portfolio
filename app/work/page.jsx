@@ -212,6 +212,125 @@ const projects = [
   },
   {
     num: "12",
+    category: "Fullstack",
+    title: "EMBER & OLIVE Kitchen",
+    description:
+      "White-label website template for restaurants, cafés and snack shops in Lebanon. Bilingual Arabic (right to left) and English, a searchable menu with sticky category tabs, dish options and a basket that becomes one WhatsApp order, with delivery areas, minimums and live opening hours.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/ember-olive-kitchen.jpg",
+    live: "https://emberolive.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "13",
+    category: "Fullstack",
+    title: "MAISON LAYAL Beauty Studio",
+    description:
+      "White-label website template for women’s beauty salons: hair, nails, lashes, brows and makeup. Bilingual Arabic (right to left) and English, a service menu with packages, a booking builder that matches specialists to their days, gift cards and a polish-shade fan that opens on page load.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/maison-layal-beauty.jpg",
+    live: "https://maisonlayal.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "14",
+    category: "Fullstack",
+    title: "HAVEN & KEY Properties",
+    description:
+      "White-label website template for real estate agencies in Lebanon. Bilingual Arabic (right to left) and English, filterable listings for sale and rent with shareable links, photo galleries, side-by-side compare, agent WhatsApp enquiries and a list-your-property form.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/haven-and-key-properties.jpg",
+    live: "https://havenkey.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "15",
+    category: "Fullstack",
+    title: "VOLTA Mobile",
+    description:
+      "White-label website template for phone and electronics shops. Bilingual Arabic (right to left) and English, a pegboard catalogue of accessories and refurbished phones with a basket, a repair request builder and a trade-in form, each sent as a WhatsApp message, and a charging battery hero.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/volta-mobile.jpg",
+    live: "https://volta.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "16",
+    category: "Fullstack",
+    title: "LUMA Dental & Skin Clinic",
+    description:
+      "White-label website template for dental and skin clinics in Lebanon. Bilingual Arabic (right to left) and English, department tabs with treatments and prices, doctor profiles, an appointment request builder that follows each doctor’s days, and a clear emergency line. No medical claims or invented reviews.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/luma-dental-skin.jpg",
+    live: "https://luma.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "17",
+    category: "Fullstack",
+    title: "PULSE ROOM Fitness",
+    description:
+      "White-label website template for gyms and fitness studios. Bilingual Arabic (right to left) and English, a live weekly timetable that opens on today, coaches, membership plans with real savings and a plan helper, a free-trial builder on WhatsApp and a loading-barbell hero.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/pulse-room-fitness.jpg",
+    live: "https://pulseroom.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "18",
+    category: "Fullstack",
+    title: "SUKKAR & CO. Patisserie",
+    description:
+      "White-label website template for cake and sweets shops in Lebanon. Bilingual Arabic (right to left) and English, a counter of Lebanese sweets and French pastries sold by the piece or the kilo, a box that becomes a WhatsApp order, a custom cake builder with allergen notes and a piped-icing hero.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/sukkar-and-co.jpg",
+    live: "https://sukkar.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "19",
     category: "Backend",
     title: "SMS & WhatsApp OTP Service",
     description:
@@ -222,7 +341,7 @@ const projects = [
     github: "",
   },
   {
-    num: "13",
+    num: "20",
     category: "Fullstack",
     title: "Ticketing System",
     description:
@@ -238,7 +357,7 @@ const projects = [
     github: "",
   },
   {
-    num: "14",
+    num: "21",
     category: "Fullstack",
     title: "Voucher Platform",
     description:
@@ -249,7 +368,7 @@ const projects = [
     github: "",
   },
   {
-    num: "15",
+    num: "22",
     category: "Fullstack",
     title: "HR System",
     description:
@@ -266,7 +385,7 @@ const projects = [
     github: "",
   },
   {
-    num: "16",
+    num: "23",
     category: "Fullstack",
     title: "FlashCalls Prevention",
     description:
@@ -282,7 +401,7 @@ const projects = [
     github: "",
   },
   {
-    num: "17",
+    num: "24",
     category: "Fullstack",
     title: "Soléna",
     description:
@@ -293,7 +412,7 @@ const projects = [
     github: "",
   },
   {
-    num: "18",
+    num: "25",
     category: "Fullstack",
     title: "Pro Tuning",
     description:
@@ -308,7 +427,7 @@ const projects = [
     github: "",
   },
   {
-    num: "19",
+    num: "26",
     category: "Mobile",
     title: "Zaytoun Store App",
     description:
@@ -319,7 +438,7 @@ const projects = [
     github: "",
   },
   {
-    num: "20",
+    num: "27",
     category: "Open source",
     title: "whish-pay",
     description:
@@ -330,7 +449,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/whish-pay",
   },
   {
-    num: "21",
+    num: "28",
     category: "Open source",
     title: "icarry-sdk",
     description:
@@ -341,7 +460,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/icarry-sdk",
   },
   {
-    num: "22",
+    num: "29",
     category: "Open source",
     title: "olx-lebanon-sdk",
     description:
@@ -352,7 +471,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/olx-lebanon-sdk",
   },
   {
-    num: "23",
+    num: "30",
     category: "Backend",
     title: "Flyesim",
     description: "Esim services provider.",
@@ -367,7 +486,7 @@ const projects = [
     github: "",
   },
   {
-    num: "24",
+    num: "31",
     category: "Fullstack",
     title: "QR Menu",
     description: "QR Menu SAAS system for rest-caffe with admin area",
@@ -382,7 +501,7 @@ const projects = [
     github: "",
   },
   {
-    num: "25",
+    num: "32",
     category: "Fullstack",
     title: "Pancake Paradise",
     description: "Beautiful landing page for a pancake shop startup.",
@@ -397,7 +516,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/pancake-world",
   },
   {
-    num: "26",
+    num: "33",
     category: "Fullstack",
     title: "VivaPain",
     description:
@@ -408,7 +527,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/VIVAPAINNoPainNoGain",
   },
   {
-    num: "27",
+    num: "34",
     category: "Fullstack",
     title: "Todos",
     description:
@@ -424,7 +543,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Todo-next-WebApp",
   },
   {
-    num: "28",
+    num: "35",
     category: "frontend",
     title: "YouTube Playlist Calculator",
     description: "Calculate your playlists time easily.",
@@ -435,7 +554,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/YouTube-Playlist-Calculator",
   },
   {
-    num: "29",
+    num: "36",
     category: "frontend",
     title: "Arabic Arabic Converter for Adobe",
     description:
@@ -447,7 +566,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/arabic-arabic-converter",
   },
   {
-    num: "30",
+    num: "37",
     category: "frontend",
     title: "Finite State Machine Designer",
     description: "Design your finite state machines here.",
@@ -458,7 +577,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/Finite-State-Machine-Designer",
   },
   {
-    num: "31",
+    num: "38",
     category: "Backend",
     title: "Muslim Prayers API",
     description:
@@ -469,7 +588,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Prayers-API",
   },
   {
-    num: "32",
+    num: "39",
     category: "Fullstack",
     title: "Zaytoun CRS",
     description: "Frontpage for the computer repair service zaytoun crs",
