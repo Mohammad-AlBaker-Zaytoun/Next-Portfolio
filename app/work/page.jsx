@@ -352,6 +352,91 @@ const projects = [
   },
   {
     num: "20",
+    category: "Fullstack",
+    title: "MORNING OVEN Manakish",
+    description:
+      "White-label website template for manakish bakeries (فرن مناقيش) in Lebanon. Bilingual Arabic (right to left) and English, an oven menu by the piece with allergens, a build-your-own manousheh with a live drawing, family and office trays whose toppings must add up, early-morning oven status and a WhatsApp order for pickup or delivery.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/morning-oven-manakish.jpg",
+    live: "https://morningoven.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "21",
+    category: "Fullstack",
+    title: "HABBE Roastery",
+    description:
+      "White-label website template for nut and coffee roasteries (محمصة). Bilingual Arabic (right to left) and English, a counter sold by weight with a scale dial, a coffee bar with roast, cardamom and grind, gift trays filled compartment by compartment, a weekly roasting board and one WhatsApp order with exact totals.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/habbe-roastery.jpg",
+    live: "https://habbe.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "22",
+    category: "Fullstack",
+    title: "PETAL & STEM Florist",
+    description:
+      "White-label website template for florists and gift shops. Bilingual Arabic (right to left) and English, arrangements by occasion, a bouquet builder that draws the bouquet stem by stem, gifts and card messages, delivery to someone else with a same-day countdown, and a WhatsApp order with recipient and sender kept apart.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/petal-and-stem-florist.jpg",
+    live: "https://petalstem.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "23",
+    category: "Fullstack",
+    title: "FOLD & PRESS Laundry",
+    description:
+      "White-label website template for laundries and dry cleaners (مصبغة). Bilingual Arabic (right to left) and English, a price list per item and service, a ticket builder with express speeds the shop can really meet, pickup and delivery windows by area, a ready-by date, a care-label guide and a spinning washing-machine hero.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/fold-and-press-laundry.jpg",
+    live: "https://foldpress.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "24",
+    category: "Fullstack",
+    title: "SHINE BAY Car Wash",
+    description:
+      "White-label website template for car washes and detailing studios. Bilingual Arabic (right to left) and English, prices that follow the car size, a booking builder whose times follow opening hours, bays and job length, add-ons, pickup by area, monthly wash plans with real savings and a squeegee that wipes the hero clean.",
+    stack: [
+      { name: "Next.Js" },
+      { name: "TypeScript" },
+      { name: "Tailwind Css" },
+      { name: "Motion" },
+      { name: "Vercel" },
+    ],
+    image: "/assets/work/shine-bay-car-wash.jpg",
+    live: "https://shinebay.zaytounsolutions.com",
+    github: "",
+  },
+  {
+    num: "25",
     category: "Backend",
     title: "SMS & WhatsApp OTP Service",
     description:
@@ -362,7 +447,7 @@ const projects = [
     github: "",
   },
   {
-    num: "21",
+    num: "26",
     category: "Fullstack",
     title: "Ticketing System",
     description:
@@ -378,7 +463,7 @@ const projects = [
     github: "",
   },
   {
-    num: "22",
+    num: "27",
     category: "Fullstack",
     title: "Voucher Platform",
     description:
@@ -389,7 +474,7 @@ const projects = [
     github: "",
   },
   {
-    num: "23",
+    num: "28",
     category: "Fullstack",
     title: "HR System",
     description:
@@ -406,7 +491,7 @@ const projects = [
     github: "",
   },
   {
-    num: "24",
+    num: "29",
     category: "Fullstack",
     title: "FlashCalls Prevention",
     description:
@@ -422,7 +507,7 @@ const projects = [
     github: "",
   },
   {
-    num: "25",
+    num: "30",
     category: "Fullstack",
     title: "Soléna",
     description:
@@ -433,7 +518,7 @@ const projects = [
     github: "",
   },
   {
-    num: "26",
+    num: "31",
     category: "Fullstack",
     title: "Pro Tuning",
     description:
@@ -448,7 +533,7 @@ const projects = [
     github: "",
   },
   {
-    num: "27",
+    num: "32",
     category: "Mobile",
     title: "Zaytoun Store App",
     description:
@@ -459,7 +544,7 @@ const projects = [
     github: "",
   },
   {
-    num: "28",
+    num: "33",
     category: "Open source",
     title: "whish-pay",
     description:
@@ -470,7 +555,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/whish-pay",
   },
   {
-    num: "29",
+    num: "34",
     category: "Open source",
     title: "icarry-sdk",
     description:
@@ -481,7 +566,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/icarry-sdk",
   },
   {
-    num: "30",
+    num: "35",
     category: "Open source",
     title: "olx-lebanon-sdk",
     description:
@@ -492,7 +577,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/olx-lebanon-sdk",
   },
   {
-    num: "31",
+    num: "36",
     category: "Backend",
     title: "Flyesim",
     description: "Esim services provider.",
@@ -507,7 +592,7 @@ const projects = [
     github: "",
   },
   {
-    num: "32",
+    num: "37",
     category: "Fullstack",
     title: "QR Menu",
     description: "QR Menu SAAS system for rest-caffe with admin area",
@@ -522,7 +607,7 @@ const projects = [
     github: "",
   },
   {
-    num: "33",
+    num: "38",
     category: "Fullstack",
     title: "Pancake Paradise",
     description: "Beautiful landing page for a pancake shop startup.",
@@ -537,7 +622,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/pancake-world",
   },
   {
-    num: "34",
+    num: "39",
     category: "Fullstack",
     title: "VivaPain",
     description:
@@ -548,7 +633,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/VIVAPAINNoPainNoGain",
   },
   {
-    num: "35",
+    num: "40",
     category: "Fullstack",
     title: "Todos",
     description:
@@ -564,7 +649,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Todo-next-WebApp",
   },
   {
-    num: "36",
+    num: "41",
     category: "frontend",
     title: "YouTube Playlist Calculator",
     description: "Calculate your playlists time easily.",
@@ -575,7 +660,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/YouTube-Playlist-Calculator",
   },
   {
-    num: "37",
+    num: "42",
     category: "frontend",
     title: "Arabic Arabic Converter for Adobe",
     description:
@@ -587,7 +672,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/arabic-arabic-converter",
   },
   {
-    num: "38",
+    num: "43",
     category: "frontend",
     title: "Finite State Machine Designer",
     description: "Design your finite state machines here.",
@@ -598,7 +683,7 @@ const projects = [
       "https://github.com/Mohammad-AlBaker-Zaytoun/Finite-State-Machine-Designer",
   },
   {
-    num: "39",
+    num: "44",
     category: "Backend",
     title: "Muslim Prayers API",
     description:
@@ -609,7 +694,7 @@ const projects = [
     github: "https://github.com/Mohammad-AlBaker-Zaytoun/Prayers-API",
   },
   {
-    num: "40",
+    num: "45",
     category: "Fullstack",
     title: "Zaytoun CRS",
     description: "Frontpage for the computer repair service zaytoun crs",
