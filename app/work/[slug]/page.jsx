@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { BsArrowUpRight, BsGithub } from "react-icons/bs";
 import FadeIn from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
+import { pageMetadata } from "@/lib/metadata";
 import { projects } from "@/lib/projects";
 import { projectPages } from "@/lib/project-pages";
 
@@ -21,18 +22,11 @@ const find = (slug) => {
 export const generateMetadata = ({ params }) => {
   const project = find(params.slug);
   if (!project) return {};
-  const title = `${project.title} | Mohammad Zaytoun`;
-  return {
-    title,
+  return pageMetadata({
+    title: `${project.title} | Mohammad Zaytoun`,
     description: project.line,
-    openGraph: { title, description: project.line, images: [project.image] },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description: project.line,
-      images: [project.image],
-    },
-  };
+    images: [project.image],
+  });
 };
 
 const round =

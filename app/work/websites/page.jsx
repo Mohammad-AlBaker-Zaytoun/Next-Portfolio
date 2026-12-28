@@ -3,19 +3,15 @@ import Link from "next/link";
 import { BsArrowDownRight } from "react-icons/bs";
 import FadeIn from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
+import { pageMetadata } from "@/lib/metadata";
 import { websites } from "@/lib/projects";
 
-const title = "Websites for local businesses | Mohammad Zaytoun";
-const description =
-  "19 websites for local businesses, in Arabic and English, from perfume houses and garages to clinics, bakeries and florists.";
-const images = [websites[0].image];
-
-export const metadata = {
-  title,
-  description,
-  openGraph: { title, description, images },
-  twitter: { card: "summary_large_image", title, description, images },
-};
+export const metadata = pageMetadata({
+  title: "Websites for local businesses | Mohammad Zaytoun",
+  description:
+    "19 websites for local businesses, in Arabic and English, from perfume houses and garages to clinics, bakeries and florists.",
+  images: [websites[0].image],
+});
 
 const Websites = () => (
   <FadeIn className="min-h-[80vh] py-12">

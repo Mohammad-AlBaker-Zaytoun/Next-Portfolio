@@ -7,6 +7,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 
 // components
 import Header from "@/components/Header";
+import { pageMetadata, siteUrl } from "@/lib/metadata";
 
 const JETBRAINSMONO = JetBrains_Mono({
   subsets: ["latin"],
@@ -19,36 +20,34 @@ const siteDescription =
   "Senior software engineer and team lead in Lebanon. 8+ years building messaging platforms (WhatsApp, Instagram, SMS) and full-stack products with Laravel, Next.js, Node.js and SQL Server. Open to full-time remote roles.";
 
 export const metadata = {
-  metadataBase: new URL("https://www.zaytoun.dev"),
-  title: siteTitle,
-  description: siteDescription,
-  openGraph: {
-    title: siteTitle,
-    description: siteDescription,
-    url: "/",
-    siteName: "Mohammad Zaytoun",
-    type: "website",
-    images: [
-      {
-        url: "/og.png",
-        width: 1200,
-        height: 630,
-        alt: "Mohammad Zaytoun, Senior Software Engineer",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: siteTitle,
-    description: siteDescription,
-    images: ["/og.png"],
-  },
+  metadataBase: new URL(siteUrl),
+  ...pageMetadata({ title: siteTitle, description: siteDescription }),
+};
+
+// Tells search engines who the site is about.
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Mohammad Zaytoun",
+  url: siteUrl,
+  image: `${siteUrl}/og.png`,
+  jobTitle: "Senior Software Engineer",
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Al Maaref University" },
+  address: { "@type": "PostalAddress", addressCountry: "LB" },
+  sameAs: [
+    "https://github.com/Mohammad-AlBaker-Zaytoun",
+    "https://www.linkedin.com/in/mohammad-al-baker-zaytoun-337625135/",
+  ],
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${JETBRAINSMONO.variable}`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
+        />
         <Header />
         <StairTransition />
         <PageTransition>
