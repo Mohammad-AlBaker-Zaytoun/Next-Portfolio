@@ -1,5 +1,13 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Lets a local preview be built beside a running one.
+  distDir: process.env.NEXT_DIST || ".next",
+  // KALLEMO was called SmartChat before.
+  async redirects() {
+    return [
+      { source: "/work/smartchat", destination: "/work/kallemo", permanent: true },
+    ];
+  },
   // Add security headers
   async headers() {
     return [

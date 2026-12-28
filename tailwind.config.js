@@ -17,6 +17,7 @@ module.exports = {
       md: "768px",
       lg: "960px",
       xl: "1200px",
+      short: { raw: "(min-width: 960px) and (max-height: 620px)" },
     },
     fontFamily: {
       primary: "var(--font-jetbrainsMono)",

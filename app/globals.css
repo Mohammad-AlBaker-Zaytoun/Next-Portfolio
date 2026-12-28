@@ -3,6 +3,17 @@
 @tailwind utilities;
 
 @layer base {
+  /* Height of the project area on the Work page: what is left under the header. */
+  :root {
+    --work-h: clamp(360px, calc(100dvh - 140px), 560px);
+  }
+
+  @media (min-width: 1200px) {
+    :root {
+      --work-h: clamp(400px, calc(100dvh - 172px), 560px);
+    }
+  }
+
   body {
     @apply font-primary bg-primary text-white leading-loose;
   }
