@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Work and projects | Mohammad Zaytoun",
   description:
-    "Projects by Mohammad Zaytoun: a CPaaS platform, the KALLEMO WhatsApp inbox, Lebanon in 3D, e-commerce stores, open-source SDKs and websites for local businesses.",
+    "Projects by Mohammad Zaytoun: a CPaaS platform, the KALLEMO WhatsApp inbox, Lebanon in 3D, a road danger trainer, e-commerce stores, open-source SDKs and websites for local businesses.",
 });
 
 const WorkLayout = ({ children }) => children;
